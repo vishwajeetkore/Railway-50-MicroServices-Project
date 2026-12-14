@@ -8,7 +8,7 @@ apiVersion: eksctl.io/v1alpha5
 kind: ClusterConfig
 metadata:
   name: railshack
-  region: ap-south-1
+  region: us-east-1
   # Always pin the Kubernetes version. Without it, eksctl picks its own default, which can be
   # close to the end of standard support (after that, AWS charges ~6x for extended support).
   # Check what is current:  aws eks describe-cluster-versions --region ap-south-1
